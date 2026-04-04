@@ -5,12 +5,12 @@ This project presents an interactive Tableau dashboard analyzing Netflix's globa
 
 ❓ Problem Statement
 With the rapid expansion of streaming platforms, understanding content trends is crucial for decision-making. This project analyzes Netflix data to identify:
-1) Content growth patterns over time
-2) Popular genres and ratings
-3) Country-wise distribution of content
-4) Differences between Movies and TV Shows
+Content growth patterns over time
+Popular genres and ratings
+Country-wise distribution of content
+Differences between Movies and TV Shows
 
-📈 Key Insights:
+📈 Key Insights
 📅 Significant growth in content addition observed after 2015
 🎬 Movies dominate the platform compared to TV Shows
 🌍 Majority of content is concentrated in a few countries (e.g., US, India)
@@ -18,11 +18,11 @@ With the rapid expansion of streaming platforms, understanding content trends is
 ⭐ Most content falls under TV-MA and TV-14 ratings
 
 🛠 Tools & Technologies
- 1) Tableau (Dashboard & Visualization)
- 2) Dataset: Netflix Titles Dataset
- 3) Data Cleaning: Basic preprocessing
+Tableau (Dashboard & Visualization)
+Dataset: Netflix Titles Dataset
+Data Cleaning: Basic preprocessing
 
-📊 Dashboard Features:
+📊 Dashboard Features
 🌍 Global content distribution map
 🎭 Top 10 genres analysis
 ⭐ Ratings distribution
@@ -30,7 +30,7 @@ With the rapid expansion of streaming platforms, understanding content trends is
 🎬 Movies vs TV Shows comparison
 🔎 Interactive filters (Type, Country)
 
-📂 Project Files:
+📂 Project Files
 Netflix.twb → Tableau workbook
 netflix_titles.csv → Dataset
 Netflix Dashboard.png → Dashboard preview
