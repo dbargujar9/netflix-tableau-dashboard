@@ -68,7 +68,7 @@ This project aims to analyze Netflix data to identify:
 ## 🚀 About Me
 
 👤 **Dhruv Bargujar**
-Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning
+Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning  
 
 ---
 
