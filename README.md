@@ -10,7 +10,7 @@ With the rapid expansion of streaming platforms, understanding content trends is
 3) Country-wise distribution of content
 4) Differences between Movies and TV Shows
 
-📈 Key Insights
+📈 Key Insights:
 📅 Significant growth in content addition observed after 2015
 🎬 Movies dominate the platform compared to TV Shows
 🌍 Majority of content is concentrated in a few countries (e.g., US, India)
@@ -22,7 +22,7 @@ With the rapid expansion of streaming platforms, understanding content trends is
  2) Dataset: Netflix Titles Dataset
  3) Data Cleaning: Basic preprocessing
 
-📊 Dashboard Features
+📊 Dashboard Features:
 🌍 Global content distribution map
 🎭 Top 10 genres analysis
 ⭐ Ratings distribution
@@ -30,12 +30,13 @@ With the rapid expansion of streaming platforms, understanding content trends is
 🎬 Movies vs TV Shows comparison
 🔎 Interactive filters (Type, Country)
 
-📂 Project Files
+📂 Project Files:
 Netflix.twb → Tableau workbook
 netflix_titles.csv → Dataset
 Netflix Dashboard.png → Dashboard preview
 
 🚀 About Me
+
 👤 Dhruv Bargujar
 Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning
 
