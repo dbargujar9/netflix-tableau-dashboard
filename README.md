@@ -11,11 +11,11 @@ With the rapid expansion of streaming platforms, understanding content trends is
 4) Differences between Movies and TV Shows
 
 📈 Key Insights
-  📅 Significant growth in content addition observed after 2015
-  🎬 Movies dominate the platform compared to TV Shows
-  🌍 Majority of content is concentrated in a few countries (e.g., US, India)
-  🎭 Drama and International content are among the most popular genres
-  ⭐ Most content falls under TV-MA and TV-14 ratings
+📅 Significant growth in content addition observed after 2015
+🎬 Movies dominate the platform compared to TV Shows
+🌍 Majority of content is concentrated in a few countries (e.g., US, India)
+🎭 Drama and International content are among the most popular genres
+⭐ Most content falls under TV-MA and TV-14 ratings
 
 🛠 Tools & Technologies
  1) Tableau (Dashboard & Visualization)
@@ -23,12 +23,12 @@ With the rapid expansion of streaming platforms, understanding content trends is
  3) Data Cleaning: Basic preprocessing
 
 📊 Dashboard Features
-  🌍 Global content distribution map
-  🎭 Top 10 genres analysis
-  ⭐ Ratings distribution
-  📅 Year-wise content trend
-  🎬 Movies vs TV Shows comparison
-  🔎 Interactive filters (Type, Country)
+🌍 Global content distribution map
+🎭 Top 10 genres analysis
+⭐ Ratings distribution
+📅 Year-wise content trend
+🎬 Movies vs TV Shows comparison
+🔎 Interactive filters (Type, Country)
 
 📂 Project Files
 Netflix.twb → Tableau workbook
