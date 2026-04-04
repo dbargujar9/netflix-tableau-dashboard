@@ -40,11 +40,6 @@ This project analyzes Netflix data to identify:
 
 ## 🛠 Tools & Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python" height="40"/>
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40"/>
-</p>
-
 * 📊 Tableau (Dashboard & Visualization)
 * 📁 Dataset: Netflix Titles Dataset
 * 🧹 Data Cleaning & Preprocessing
