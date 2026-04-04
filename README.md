@@ -1,38 +1,49 @@
-# 🎬 Netflix Content Analysis Dashboard (Tableau)
+# 🎬 Netflix Content Analysis Dashboard
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tool-Tableau-blue?style=for-the-badge&logo=tableau">
+  <img src="https://img.shields.io/badge/Data-Visualization-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Project-Level%20Project-success?style=for-the-badge">
+</p>
 
 ---
 
 ## 📊 Project Overview
 
 This project presents an interactive Tableau dashboard analyzing Netflix's global content library.
-The objective is to uncover trends in content distribution, genre popularity, and platform growth over time, and derive actionable insights.
+The objective is to uncover trends in content distribution, genre popularity, and platform growth over time.
 
 ---
 
 ## ❓ Problem Statement
 
-With the rapid expansion of streaming platforms, understanding content trends is essential for data-driven decision-making.
+With the rapid growth of streaming platforms, understanding content trends is crucial for decision-making.
 
-This project aims to analyze Netflix data to identify:
+This project analyzes Netflix data to identify:
 
 * 📅 Content growth trends over time
-* 🌍 Country-wise distribution of content
+* 🌍 Country-wise content distribution
 * 🎭 Popular genres and ratings
-* 🎬 Differences between Movies and TV Shows
+* 🎬 Movies vs TV Shows comparison
 
 ---
 
 ## 📈 Key Insights
 
-* 📅 Significant growth in content addition observed after 2015
+* 📅 Content growth increased significantly after 2015
 * 🎬 Movies dominate the platform compared to TV Shows
-* 🌍 Majority of content is concentrated in countries like the US and India
-* 🎭 Drama and International content are among the most popular genres
-* ⭐ Most content falls under TV-MA and TV-14 ratings
+* 🌍 Most content comes from the US and India
+* 🎭 Drama & International genres are highly popular
+* ⭐ Majority content falls under TV-MA and TV-14
 
 ---
 
 ## 🛠 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" height="40"/>
+  <img src="https://skillicons.dev/icons?i=sqlite" height="40"/>
+</p>
 
 * 📊 Tableau (Dashboard & Visualization)
 * 📁 Dataset: Netflix Titles Dataset
@@ -42,18 +53,20 @@ This project aims to analyze Netflix data to identify:
 
 ## 📊 Dashboard Features
 
-* 🌍 Global content distribution map
-* 🎭 Top 10 genres analysis
+* 🌍 Global content map
+* 🎭 Top 10 genres
 * ⭐ Ratings distribution
-* 📅 Year-wise content trend
-* 🎬 Movies vs TV Shows comparison
-* 🔎 Interactive filters (Type, Country)
+* 📅 Year-wise trends
+* 🎬 Movie vs TV Show comparison
+* 🔎 Interactive filters
 
 ---
 
 ## 🖼 Dashboard Preview
 
-![Dashboard](Netflix%20Dashboard.png)
+<p align="center">
+  <img src="netflix_dashboard.png" width="850">
+</p>
 
 ---
 
@@ -61,18 +74,21 @@ This project aims to analyze Netflix data to identify:
 
 * `Netflix.twb` → Tableau workbook
 * `netflix_titles.csv` → Dataset
-* `Netflix Dashboard.png` → Dashboard preview
+* `netflix_dashboard.png` → Dashboard preview
 
 ---
 
 ## 🚀 About Me
 
 👤 **Dhruv Bargujar**
-Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning  
+
+Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning
+
+🔗 LinkedIn: www.linkedin.com/in/dhruvbargujar
+💻 GitHub: https://github.com/dbargujar9
 
 ---
 
 ## ⭐ Support
 
-If you like this project, feel free to ⭐ the repository!
-
+If you like this project, don’t forget to ⭐ the repository!
