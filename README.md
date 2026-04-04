@@ -80,6 +80,7 @@ This project analyzes Netflix data to identify:
 Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Machine Learning
 
 🔗 LinkedIn: www.linkedin.com/in/dhruvbargujar
+
 💻 GitHub: https://github.com/dbargujar9
 
 ---
